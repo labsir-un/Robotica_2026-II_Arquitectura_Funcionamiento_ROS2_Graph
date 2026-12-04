@@ -175,6 +175,7 @@ source /opt/ros/lyrical/setup.bash
 # 2) Instalar herramientas de compilación (solo es necesario una vez)
 sudo apt update
 sudo apt install -y python3-colcon-common-extensions python3-rosdep
+sudo apt install -y build-essential cmake python3-colcon-common-extensions python3-rosdep
 
 # 3) Crear carpeta raíz para las prácticas de arquitectura
 mkdir -p ~/ros2_lyrical/tests_ws
